@@ -1,7 +1,7 @@
 # AZ4C Campus Assignment, Level 4: HR policy assistant
 
 > [!NOTE]
-> **Note for Reviewers:** Thank you for reviewing my submission! The original assignment brief is kept below for reference, and my personal README notes (how to run on a fresh laptop, what was hard, future improvements, and honest AI-tool usage) begin under **[My notes](#My-notes)** at **line 110**.
+> **Note for Reviewers:** Thank you for reviewing my submission! The original assignment brief is kept below for reference, and my personal README notes (how to run on a fresh laptop, what was hard, future improvements, and honest AI-tool usage) begin under **[MY notes](#my-notes)** at **line 110**.
 
 > **Keep the `assistant` folder and its function names as they are.** Our hidden tests run your code through
 > them, so a renamed or moved folder can't be graded. Add your own files and modules around them. We grade
@@ -115,8 +115,8 @@ Requires **Python 3.10+** (verified on Python 3.14) and `git`. No local LLM serv
 
 ```bash
 # 1. Clone the repository and enter the folder
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Gaurishp/HR-policy-assistant.git
+cd HR-policy-assistant
 
 # 2. (Optional) Create and activate a virtual environment
 python -m venv .venv
